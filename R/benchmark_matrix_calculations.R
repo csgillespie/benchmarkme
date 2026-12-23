@@ -35,7 +35,7 @@ bm_matrix_cal_manip = function(runs = 3, verbose = TRUE) {
     timings[i, 1:3] = timing[1:3]
   }
   if (verbose)
-    message(c("\tCreation, transp., deformation of a 5,000 x 5,000 matrix", timings_mean(timings)))
+    message(c("\tCreation, transp., deformation of a 2,500 x 2,500 matrix", timings_mean(timings)))
   timings
 }
 
